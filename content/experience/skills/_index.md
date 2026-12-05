@@ -3,6 +3,131 @@ title: 'Experience & Vita'
 date: 2024-05-19
 type: landing
 
+# Canonical certification metadata; the CV generator refreshes the scrolling display.
+certifications:
+- name: AWS Certified Cloud Practitioner
+  issuer: Amazon Web Services (AWS)
+  issue_date: 2026-08
+  expiry_date: 2029-08
+  credential_id: 11193d42-f55a-463d-8bae-37900a75808d
+  credential_url: https://www.credly.com/badges/11193d42-f55a-463d-8bae-37900a75808d/
+  issuer_url: https://aws.amazon.com/certification/
+  icon: /media/icons/brands/amazon_aws.svg
+- name: Data Center Certified Associate (DDCA)
+  issuer: Schneider Electric
+  issue_date: 2026-08
+  expiry_date: null
+  credential_id: www.se.com/us/en/about-us/university/
+  credential_url: https://www.se.com/us/en/about-us/university/
+  icon: /media/icons/brands/schneider_electric.svg
+- name: AWS Certified AI Practitioner
+  issuer: Amazon Web Services (AWS)
+  issue_date: 2026-08
+  expiry_date: null
+  credential_id: b827b2aa-21d6-4519-861a-382fe24a38e5
+  credential_url: https://www.credly.com/badges/b827b2aa-21d6-4519-861a-382fe24a38e5/
+  issuer_url: https://aws.amazon.com/certification/
+  icon: /media/icons/brands/amazon_aws.svg
+- name: 'UBS Certificate: Certified Engineer (Gold)'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/431d9fc0-bf95-40a0-8a38-b4ec423b8082/
+  icon: /media/icons/certifications/ubs.svg
+- name: 'UBS Certificate: Certified Engineer (Silver)'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/12be485c-b8a2-4476-855e-09c39504930b/
+  icon: /media/icons/certifications/ubs.svg
+- name: Project Management Professional (PMP)
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/56d47be1-38ca-4d7b-bce5-876843938cb3/
+  icon: /media/icons/certifications/pmp.svg
+- name: 'Microsoft Certified: Security Compliance, and  Identity Fundamentals'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/b290b8dc-1554-4947-99fa-dc518e80b1ee
+  icon: /media/icons/certifications/microsoft.svg
+- name: 'UBS Certificate: Certified Engineer'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/earner/earned/badge/03c38e82-5a29-4655-9277-455f7b94b102
+  icon: /media/icons/certifications/ubs.svg
+- name: 'GitLab Certificate: Certified CI/CD Specialist'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/earner/earned/badge/6667c1f7-5f7a-47d5-88b3-e243186ee31d
+  icon: /media/icons/certifications/gitlab.svg
+- name: 'GitLab Certificate: Certified Associate'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/earner/earned/badge/e8e337aa-6980-4999-be11-793e1fa27d3c
+  icon: /media/icons/certifications/gitlab.svg
+- name: 'ISTQB Board: Certified Tester'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.certible.com/verify/4735d201ae3995c67b0fbd92d54a73c6/
+  icon: /media/icons/certifications/istqb.svg
+- name: 'Hackerrank Certificate: SQL (Advanced)'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.hackerrank.com/certificates/ebec89f9ec25
+  icon: /media/icons/certifications/hackerrank.svg
+- name: 'Microsoft Certified: Azure AI Fundamentals'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/a407b848-0df0-447d-b951-64f50e0a992d
+  icon: /media/icons/certifications/microsoft.svg
+- name: 'Microsoft Certified: Azure Data Fundamentals'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/4cad5e73-97fe-473f-a5cd-185e328ab5b5
+  icon: /media/icons/certifications/microsoft.svg
+- name: 'Microsoft Certified: Azure Fundamentals'
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/faa0ff22-16a4-4733-932e-939b7425a7dd
+  icon: /media/icons/certifications/microsoft.svg
+- name: Professional Scrum Master I (PSM I)
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.credly.com/badges/279b67e1-2899-4313-9814-0055ce0f60bc
+  icon: /media/icons/certifications/scrum.svg
+- name: Genomic Data Science Spezialisierung
+  issuer: null
+  issue_date: null
+  expiry_date: null
+  credential_id: null
+  credential_url: https://www.coursera.org/account/accomplishments/specialization/certificate/LJVYZADRCV89
+  icon: /media/icons/certifications/coursera.svg
+
+
 design:
   # Section spacing
   spacing: '5rem'
@@ -48,62 +173,27 @@ sections:
       filters:
         folders:
           - project
-      text: 
+      text: |
         <marquee behavior="alternate" direction="left" SCROLLAMOUNT="3">
-          <table>
-            <tr> 
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/431d9fc0-bf95-40a0-8a38-b4ec423b8082/"> UBS Certificate:<br>Certified Engineer (Gold)</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/12be485c-b8a2-4476-855e-09c39504930b/"> UBS Certificate:<br>Certified Engineer (Silver)</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/56d47be1-38ca-4d7b-bce5-876843938cb3/"> Project Management<br>Professional (PMP)</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/b290b8dc-1554-4947-99fa-dc518e80b1ee"> Microsoft Certified:<br>Security Compliance, and <br>Identity Fundamentals</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/earner/earned/badge/03c38e82-5a29-4655-9277-455f7b94b102"> UBS Certificate:<br>Certified Engineer</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/earner/earned/badge/6667c1f7-5f7a-47d5-88b3-e243186ee31d"> GitLab Certificate:<br>Certified CI/CD Specialist</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/earner/earned/badge/e8e337aa-6980-4999-be11-793e1fa27d3c"> GitLab Certificate:<br>Certified Associate</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.certible.com/verify/4735d201ae3995c67b0fbd92d54a73c6/"> ISTQB Board:<br>Certified Tester</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.hackerrank.com/certificates/ebec89f9ec25"> Hackerrank Certificate:<br>SQL (Advanced)</a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/a407b848-0df0-447d-b951-64f50e0a992d"> Microsoft Certified:<br>Azure AI Fundamentals </a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/4cad5e73-97fe-473f-a5cd-185e328ab5b5"> Microsoft Certified:<br>Azure Data Fundamentals </a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/faa0ff22-16a4-4733-932e-939b7425a7dd"> Microsoft Certified:<br>Azure Fundamentals </a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.credly.com/badges/279b67e1-2899-4313-9814-0055ce0f60bc"> Professional Scrum<br>Master I (PSM I) </a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/LJVYZADRCV89"> Genomic Data<br>Science Spezialisierung </a> </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-            </tr>
-            <tr>
-              <td> </td>  <td> </td>
-              <td> <img src="/media/icons/certifications/ubs.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/ubs.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/pmp.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/microsoft.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/ubs.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/gitlab.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/gitlab.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/istqb.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/hackerrank.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/microsoft.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/microsoft.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/microsoft.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/scrum.svg" width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/certifications/coursera.svg" width=50 height=50 /> </td> <td> </td>
-              <td> </td> 
-            </tr>
-          </table>
+        <table><tr>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/11193d42-f55a-463d-8bae-37900a75808d/">AWS Certified Cloud Practitioner</a><br>Amazon Web Services (AWS)<br><img src="/media/icons/brands/amazon_aws.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.se.com/us/en/about-us/university/">Data Center Certified Associate (DDCA)</a><br>Schneider Electric<br><img src="/media/icons/brands/schneider_electric.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/b827b2aa-21d6-4519-861a-382fe24a38e5/">AWS Certified AI Practitioner</a><br>Amazon Web Services (AWS)<br><img src="/media/icons/brands/amazon_aws.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/431d9fc0-bf95-40a0-8a38-b4ec423b8082/">UBS Certificate: Certified Engineer (Gold)</a><br><img src="/media/icons/certifications/ubs.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/12be485c-b8a2-4476-855e-09c39504930b/">UBS Certificate: Certified Engineer (Silver)</a><br><img src="/media/icons/certifications/ubs.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/56d47be1-38ca-4d7b-bce5-876843938cb3/">Project Management Professional (PMP)</a><br><img src="/media/icons/certifications/pmp.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/b290b8dc-1554-4947-99fa-dc518e80b1ee">Microsoft Certified: Security Compliance, and  Identity Fundamentals</a><br><img src="/media/icons/certifications/microsoft.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/earner/earned/badge/03c38e82-5a29-4655-9277-455f7b94b102">UBS Certificate: Certified Engineer</a><br><img src="/media/icons/certifications/ubs.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/earner/earned/badge/6667c1f7-5f7a-47d5-88b3-e243186ee31d">GitLab Certificate: Certified CI/CD Specialist</a><br><img src="/media/icons/certifications/gitlab.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/earner/earned/badge/e8e337aa-6980-4999-be11-793e1fa27d3c">GitLab Certificate: Certified Associate</a><br><img src="/media/icons/certifications/gitlab.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.certible.com/verify/4735d201ae3995c67b0fbd92d54a73c6/">ISTQB Board: Certified Tester</a><br><img src="/media/icons/certifications/istqb.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.hackerrank.com/certificates/ebec89f9ec25">Hackerrank Certificate: SQL (Advanced)</a><br><img src="/media/icons/certifications/hackerrank.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/a407b848-0df0-447d-b951-64f50e0a992d">Microsoft Certified: Azure AI Fundamentals</a><br><img src="/media/icons/certifications/microsoft.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/4cad5e73-97fe-473f-a5cd-185e328ab5b5">Microsoft Certified: Azure Data Fundamentals</a><br><img src="/media/icons/certifications/microsoft.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/faa0ff22-16a4-4733-932e-939b7425a7dd">Microsoft Certified: Azure Fundamentals</a><br><img src="/media/icons/certifications/microsoft.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.credly.com/badges/279b67e1-2899-4313-9814-0055ce0f60bc">Professional Scrum Master I (PSM I)</a><br><img src="/media/icons/certifications/scrum.svg" width="50" height="50" alt="" /></td>
+        <td style="min-width:240px;max-width:320px;padding:1rem;vertical-align:top;overflow-wrap:anywhere"><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/LJVYZADRCV89">Genomic Data Science Spezialisierung</a><br><img src="/media/icons/certifications/coursera.svg" width="50" height="50" alt="" /></td>
+        </tr></table>
         </marquee>
 
   - block: skills
@@ -235,7 +325,6 @@ sections:
               <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
               <td> Jupyter </td>
               <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
-              <td> Jetbrains </td>
               <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
               <td> RStudio </td>
               <td> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
@@ -248,7 +337,6 @@ sections:
               <td> <img src="/media/icons/devicon/eclipse.svg"  width=50 height=50 /> </td> <td> </td>
               <td> <img src="/media/icons/devicon/pycharm.svg"  width=50 height=50 /> </td> <td> </td>
               <td> <img src="/media/icons/devicon/jupyter.svg"  width=50 height=50 /> </td> <td> </td>
-              <td> <img src="/media/icons/devicon/jetbrains.svg"  width=50 height=50 /> </td> <td> </td>
               <td> <img src="/media/icons/devicon/rstudio.svg"  width=50 height=50 /> </td> <td> </td>
               <td> </td>
             </tr>
@@ -418,9 +506,6 @@ sections:
           icon_pack: custom
         - name: 
           icon: devicon/jenkins
-          icon_pack: custom
-        - name: 
-          icon: devicon/jetbrain
           icon_pack: custom
         - name: 
           icon: devicon/jupyter

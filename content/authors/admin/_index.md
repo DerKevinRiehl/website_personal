@@ -44,6 +44,9 @@ education:
     - course: PhD in AI & Control in Traffic Engineering
       institution: ETH Zurich, Switzerland
       year: (ongoing)
+    - course: VSR Researcher in Sustainable Network Management
+      institution: Stanford University, USA
+      year: (ongoing)
     - course: PhD in Natural Language Processing & Corporate Finance
       institution: Technical University Darmstadt, Germany
       year: 2025

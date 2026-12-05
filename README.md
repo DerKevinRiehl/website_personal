@@ -1,3 +1,20 @@
+# Local preview
+
+On Windows, double-click **RUN_LOCALLY.bat** in this folder.
+
+The launcher reads `COMMAND.txt`, downloads the same Hugo Extended version used by
+GitHub Pages, and downloads Go if it is missing. Tools and caches stay in the
+ignored `.local-preview/` folder; no administrator rights are required. Git must
+be available (GitHub Desktop's bundled Git is also detected).
+
+The first launch needs internet access to download tools and theme dependencies
+and prepare the site's images. Later launches reuse the caches. Your browser
+opens when the preview is ready, and saved website edits reload automatically.
+Keep the console window open and press **Ctrl+C** to stop the preview.
+
+To check the launcher without downloads or compiling the site, run
+`RUN_LOCALLY.bat -CheckOnly`.
+
 # [Hugo Academic CV Theme](https://github.com/HugoBlox/theme-academic-cv)
 
 [![Screenshot](./preview.png)](https://hugoblox.com/templates/)

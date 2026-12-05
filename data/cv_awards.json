@@ -1,0 +1,182 @@
+{
+  "awards": [
+    {
+      "id": "eth-datathon-2025",
+      "year": 2025,
+      "name": "ETH Datathon — Alpiq Challenge",
+      "distinction": "Second prize",
+      "rank": 2,
+      "location": "Zürich, Switzerland",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 117,
+          "quote": "2025ETH Datathon, Zürich (Switzerland) (#2 prize) Alpiq Challenge"
+        }
+      ]
+    },
+    {
+      "id": "famelab-2024",
+      "year": 2024,
+      "name": "FameLab Science Slam Competition",
+      "distinction": "First prize",
+      "rank": 1,
+      "location": "Basel, Switzerland",
+      "website_context": "/collections_personal_scienceslam/vid-01/",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 118,
+          "quote": "2024FameLab Science Slam Competition, Basel (Switzerland) (#1 prize)"
+        }
+      ]
+    },
+    {
+      "id": "sdg-olympiad-2024",
+      "year": 2024,
+      "name": "SDG Olympiad",
+      "distinction": "Award for Enforcement of Rights of Children",
+      "rank": null,
+      "location": "Paris, France",
+      "website_context": "/collections_talks/conference7/",
+      "editorial_note": "Corrected the spelling 'Enfocement' in the English CV; no award rank is specified.",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 119,
+          "quote": "2024SDG Olympiad, Paris (France) (Award for Enfocement of Rights Of Children)"
+        }
+      ]
+    },
+    {
+      "id": "vdi-mobility-goes-additive-2020",
+      "year": 2020,
+      "name": "VDI Mobility Goes Additive Student Competition",
+      "distinction": "First prize",
+      "rank": 1,
+      "location": "Berlin, Germany",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 120,
+          "quote": "2020VDI Mobility Goes Additive Student Competition, Berlin (Germany) (#1 prize)"
+        },
+        {
+          "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
+          "paragraph_index": 83,
+          "quote": "2020VDI Mobility Goes Additive Studentenwettbewerb, Berlin (Deutschland) (#1 Platz)"
+        }
+      ]
+    },
+    {
+      "id": "rohde-schwarz-2019",
+      "year": 2019,
+      "name": "Rohde & Schwarz Global Engineering Competition",
+      "distinction": "Second prize",
+      "rank": 2,
+      "location": "Munich, Germany",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 121,
+          "quote": "2019Rohde und Schwarz Global Engineering Competition, Munich (Germany) (#2 prize)"
+        },
+        {
+          "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
+          "paragraph_index": 84,
+          "quote": "2019Rohde und Schwarz Global Engineering Wettbewerb, München (Deutschland) (#2 Platz)"
+        }
+      ]
+    },
+    {
+      "id": "dz-bank-karrierepreis-2019",
+      "year": 2019,
+      "name": "DZ BANK Karrierepreis",
+      "distinction": "First prize — best thesis in finance",
+      "rank": 1,
+      "location": "Frankfurt am Main, Germany",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 122,
+          "quote": "2019DZ Bank Karrierepreis – Best thesis in finance, Frankfurt (Germany) (#1 prize)"
+        },
+        {
+          "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
+          "paragraph_index": 85,
+          "quote": "2019DZ Bank Karrierepreis – Beste Abschlussarbeit in Finance, Frankfurt a.M. (Deutschland) (#1 Platz)"
+        }
+      ]
+    },
+    {
+      "id": "invent-a-chip-2013",
+      "year": 2013,
+      "name": "BMBF Invent A Chip Competition",
+      "distinction": "First prize",
+      "rank": 1,
+      "location": "Aachen & Hannover, Germany",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 123,
+          "quote": "2013BMBF Invent A Chip Competition, Aachen & Hannover (Germany) (#1 prize)"
+        },
+        {
+          "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
+          "paragraph_index": 86,
+          "quote": "2013BMBF Invent A Chip Wettbewerb, Aachen & Hannover (Deutschland) (#1 Platz)"
+        }
+      ]
+    }
+  ],
+  "scholarships": [
+    {
+      "id": "thomas-weiland-scholarship",
+      "name": "Thomas Weiland Stiftung",
+      "start_date": "2019-04",
+      "end_date": "2021-04",
+      "description": "Financial support from Professor Thomas Weiland, entrepreneur and professor.",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 109,
+          "quote": "04/2019 – 04/2021Thomas Weiland Stiftung"
+        },
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 110,
+          "quote": "Receiving financial support from Professor Thomas Weiland, entrepreneur and professor"
+        },
+        {
+          "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
+          "paragraph_index": 106,
+          "quote": "04/2019 – 04/2021Thomas Weiland Stiftung"
+        }
+      ]
+    },
+    {
+      "id": "studienstiftung-scholarship",
+      "name": "Studienstiftung des deutschen Volkes",
+      "start_date": "2014-12",
+      "end_date": "2021-04",
+      "description": "Financial and non-financial support for personal and professional development.",
+      "sources": [
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 111,
+          "quote": "12/2014 – 04/2021Studienstiftung des deutschen Volkes"
+        },
+        {
+          "path": "docx/cv_old/20261112_CV_KevinRiehl_EN.docx",
+          "paragraph_index": 112,
+          "quote": "Receiving intangible and financial support for my personal and professional development"
+        },
+        {
+          "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
+          "paragraph_index": 108,
+          "quote": "12/2014 – 04/2021Studienstiftung des deutschen Volkes"
+        }
+      ]
+    }
+  ]
+}

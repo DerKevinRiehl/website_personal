@@ -35,7 +35,7 @@ sections:
     content:
       title: Curriculum Vitae
       subtitle: My experience & vita
-      text: On this page you will find my...<ul><li>Certifications</li><li>Skills</li><li>Work Experience</li><li>Awards</li><li>Education</li></ul>
+      text: On this page you will find my...<ul><li>Certifications</li><li>Skills</li><li>Work Experience</li><li><a href="/experience/awards/">Awards</a></li><li>Education</li></ul>
     design:
       columns: 2
 
@@ -68,6 +68,17 @@ sections:
           date_start: '2023-11-01'
           date_end: ''
           description: ''
+
+        - title: Data Center Engineering Operations Intern
+          company: Amazon Web Services (AWS)
+          company_url: 'https://aws.amazon.com/'
+          company_logo: amazon_aws
+          location: ''
+          date_start: '2026-06-01'
+          date_end: '2026-09-30'
+          description: '• Hyperscale Data Center Operations: Design and deployment of software automation solutions (Python, Grafana, sensor data integration).
+                        • Data Center Excellence Initiative: Development of infrastructure standardization and operational excellence frameworks to enhance scalability, operational efficiency, and reliability across AWS data centers.
+                        • Technology Research: Technical research and evaluation of hyperscale data center architectures, electrical and mechanical infrastructure, and next-generation liquid cooling technologies.'
 
         - title: Senior Software Engineer
           company: Credit Suisse / Swiss IT Security Group
@@ -248,6 +259,15 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: VSR Researcher
+          company: Stanford University, Doerr School of Sustainability
+          company_url: 'https://sustainability.stanford.edu/'
+          company_logo: stanford
+          location: Stanford, California, USA
+          date_start: '2026-11-01'
+          date_end: '2027-03-31'
+          description: 'Research stay with Prof. Ines Azevedo. Research on sustainability in network resource systems, with case studies in energy, computing, and traffic.'
+
         - title: Doctoral Researcher
           company: ETH AI Center & Institute for Transport Planning & Systems, ETH Zurich
           company_url: 'https://www.ivt.ethz.ch/'

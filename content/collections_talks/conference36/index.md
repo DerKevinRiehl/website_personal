@@ -32,6 +32,8 @@ tags:
 - conference
 
 featured: true
+image:
+  preview_only: true
 
 ---
 
@@ -42,3 +44,6 @@ We show that contemporary LLM-agent stacks can automate serious criminal activit
 [NeurIPS conference page](https://neurips.cc/virtual/2026/poster/140039) · [Paper on OpenReview](https://openreview.net/forum?id=dy8ITXgyTV)
 
 The [manuscript source and figure assets](https://github.com/ghollbeck/ClaudeCokeCameraReady) are maintained separately from the [selected run records, analysis scripts, and reproduction notebooks](https://github.com/ghollbeck/ClaudeCokeCameraReady_Data). At the time of writing, access to the data repository is restricted; linking to it here does not constitute the redacted public release discussed in the manuscript.
+
+
+{{< figure src="featured.png" caption="Claude Coke: Prevent Automated Crime by Agents — conference poster" >}}

@@ -52,6 +52,17 @@ sections:
           date_end: ''
           description: ''
 
+        - title: Data Center Engineering Operations Intern
+          company: Amazon Web Services (AWS)
+          company_url: 'https://aws.amazon.com/'
+          company_logo: amazon_aws
+          location: ''
+          date_start: '2026-06-01'
+          date_end: '2026-09-30'
+          description: '• Hyperscale Data Center Operations: Design and deployment of software automation solutions (Python, Grafana, sensor data integration).
+                        • Data Center Excellence Initiative: Development of infrastructure standardization and operational excellence frameworks to enhance scalability, operational efficiency, and reliability across AWS data centers.
+                        • Technology Research: Technical research and evaluation of hyperscale data center architectures, electrical and mechanical infrastructure, and next-generation liquid cooling technologies.'
+
         - title: Senior Software Engineer
           company: Credit Suisse / Swiss IT Security Group
           company_url: 'https://www.credit-suisse.com/'

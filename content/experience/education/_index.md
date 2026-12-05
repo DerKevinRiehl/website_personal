@@ -43,6 +43,15 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: VSR Researcher
+          company: Stanford University, Doerr School of Sustainability
+          company_url: 'https://sustainability.stanford.edu/'
+          company_logo: stanford
+          location: Stanford, California, USA
+          date_start: '2026-11-01'
+          date_end: '2027-03-31'
+          description: 'Research stay with Prof. Ines Azevedo. Research on sustainability in network resource systems, with case studies in energy, computing, and traffic.'
+
         - title: Doctoral Researcher
           company: ETH AI Center & Institute for Transport Planning & Systems, ETH Zurich
           company_url: 'https://www.ivt.ethz.ch/'

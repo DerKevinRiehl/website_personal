@@ -30,6 +30,10 @@ main:
     url: /review_activities/
     parent: research
     weight: 15
+  - name: Funding & Grants
+    url: /research/funding/
+    parent: research
+    weight: 16
 #  - name: Corporate Finance
 #    url: /finance/
 #    parent: research
@@ -61,10 +65,10 @@ main:
     url: /experience/skills/
     weight: 22
     parent: cv
-#  - name: Scholarships, Competitions & Awards
-#    url: /experience/awards/
-#    weight: 23
-#    parent: cv
+  - name: Awards
+    url: /experience/awards/
+    weight: 23
+    parent: cv
 #  - name: Services
 #    url: /services/
 #    weight: 20
