@@ -1,7 +1,7 @@
 ---
 title: Awards
 type: landing
-summary: Competition awards and scholarships.
+summary: Awards and scholarships.
 design:
   spacing: 5rem
 sections:
@@ -49,6 +49,10 @@ sections:
       - **Rohde & Schwarz Global Engineering Competition** — Second prize. Munich, Germany.
 
       - **DZ BANK Karrierepreis** — First prize — best thesis in finance. Frankfurt am Main, Germany.
+
+      ### 2014
+
+      - **Deutsche Physikalische Gesellschaft (DPG) Physics Abitur Award** — Best Abitur in physics in Hessen. Hessen, Germany.
 
       ### 2013
 

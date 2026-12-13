@@ -28,6 +28,11 @@ tags:
 
 featured: true
 
+image:
+  caption: 'Bruh makin images.'
+  focal_point: ''
+  preview_only: false
+
 ---
 
 *40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Representations for the Physical Sciences Workshop, Paris, France, December 9-13, 2026.*

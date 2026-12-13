@@ -64,7 +64,7 @@ paragraphs. Rebuilding without this flag does not read the DOCX files.
 PUBLIC WEBSITE
 
 Awards is available at /experience/awards/ and appears under Experience & Vita.
-The page lists seven competition awards and two scholarships. It follows the
+The page lists eight awards and two scholarships. It follows the
 existing Hugo Blox page layout. The site's existing GitHub Pages workflow handles
 publication after the changes are pushed through the usual repository workflow.
 The master dossiers live in docx/cv_docx/, outside Hugo content/ and static/, and are not

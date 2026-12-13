@@ -38,6 +38,10 @@ tags:
 
 featured: true
 
+image:
+  focal_point: ''
+  preview_only: false
+
 ---
 
 *40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), NeurIPS’26 Workshop on AI-Native Academia: Authorship, Peer Review, and Conference Governance under AI, Atlanta, USA, December 9-13, 2026.*
@@ -47,3 +51,16 @@ Scientific peer review increasingly struggles to assess reproducibility at the s
 Kevin Riehl and Andres L. Marin contributed equally to this work and share first authorship.
 
 [Code and data on GitHub](https://github.com/AndresLaverdeMarin/agentic_reproducibility_assessment).
+
+<table>
+  <tr>
+    <td>{{< figure src="neurips_1.jpg" width=100 >}}</td>
+    <td>{{< figure src="neurips_2.jpg" width=100 >}}</td>
+    <td>{{< figure src="neurips_3.jpg" width=100 >}}</td>
+    <td>{{< figure src="neurips_4.jpg" width=100 >}}</td>
+  </tr>
+  <tr>
+    <td>{{< figure src="neurips_5.jpg" width=100 >}}</td>
+    <td>{{< figure src="neurips_6.jpg" width=100 >}}</td>
+  </tr>
+</table>

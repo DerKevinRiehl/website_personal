@@ -1,7 +1,7 @@
 {
   "format": "kevin-riehl-master-cv",
   "schema_version": "1.0.0",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-12",
   "language": "en",
   "purpose": "Comprehensive evidence dossier for tailoring truthful CVs and applications; no length limit.",
   "source_policy": {
@@ -1540,6 +1540,26 @@
           "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
           "paragraph_index": 85,
           "quote": "2019DZ Bank Karrierepreis – Beste Abschlussarbeit in Finance, Frankfurt a.M. (Deutschland) (#1 Platz)"
+        }
+      ]
+    },
+    {
+      "id": "dpg-physics-abitur-2014",
+      "year": 2014,
+      "name": "Deutsche Physikalische Gesellschaft (DPG) Physics Abitur Award",
+      "distinction": "Best Abitur in physics in Hessen",
+      "awarding_body": "Deutsche Physikalische Gesellschaft",
+      "rank": null,
+      "location": "Hessen, Germany",
+      "user_confirmation": "The candidate confirmed receiving this award from Deutsche Physikalische Gesellschaft for the best physics Abitur in Hessen.",
+      "sources": [
+        {
+          "path": "data/cv_awards.json"
+        },
+        {
+          "path": "content/experience/education/_index.md",
+          "locator": "Education; Highschool Student / German Abitur",
+          "quote": "Best Abitur (high school diploma) of the year in school, and best exam in physics examination of the year in Hessen."
         }
       ]
     },
@@ -3151,7 +3171,7 @@
       "author_notes_as_listed": null,
       "date_as_listed": "2026-12-12",
       "page_publication_date_as_listed": "2026-11-05",
-      "date_relation_to_as_of": "future",
+      "date_relation_to_as_of": "past_or_current",
       "venue_as_listed": "40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Representations for the Physical Sciences Workshop, Paris, France, December 9-13, 2026.",
       "website_publication_types": [
         "conference-journal"
@@ -3199,7 +3219,7 @@
       ],
       "date_as_listed": "2026-12-12",
       "page_publication_date_as_listed": "2026-11-05",
-      "date_relation_to_as_of": "future",
+      "date_relation_to_as_of": "past_or_current",
       "venue_as_listed": "40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), NeurIPS’26 Workshop on AI-Native Academia: Authorship, Peer Review, and Conference Governance under AI, Atlanta, USA, December 9-13, 2026.",
       "website_publication_types": [
         "conference-journal"
@@ -3240,7 +3260,7 @@
       "author_notes_as_listed": null,
       "date_as_listed": "2026-12-11",
       "page_publication_date_as_listed": "2026-11-05",
-      "date_relation_to_as_of": "future",
+      "date_relation_to_as_of": "past_or_current",
       "venue_as_listed": "American Geophysical Union Annual Meeting (AGU 2026), San Francisco, CA, USA, December 7-11, 2026.",
       "website_publication_types": [
         "conference-journal"
@@ -3282,7 +3302,7 @@
       "author_notes_as_listed": null,
       "date_as_listed": "2026-12-09",
       "page_publication_date_as_listed": "2026-11-05",
-      "date_relation_to_as_of": "future",
+      "date_relation_to_as_of": "past_or_current",
       "venue_as_listed": "40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Position Paper Track, Sydney, Australia, December 6-12, 2026.",
       "website_publication_types": [
         "conference-journal"
@@ -6537,22 +6557,6 @@
         {
           "path": "content/collections_talks/conference39/index.md",
           "website_url": "https://riehl.science/collections_talks/conference39/"
-        },
-        {
-          "path": "content/collections_talks/conference38/index.md",
-          "website_url": "https://riehl.science/collections_talks/conference38/"
-        },
-        {
-          "path": "content/collections_talks/conference37/index.md",
-          "website_url": "https://riehl.science/collections_talks/conference37/"
-        },
-        {
-          "path": "content/collections_talks/conference35/index.md",
-          "website_url": "https://riehl.science/collections_talks/conference35/"
-        },
-        {
-          "path": "content/collections_talks/conference36/index.md",
-          "website_url": "https://riehl.science/collections_talks/conference36/"
         }
       ]
     },
@@ -6816,7 +6820,7 @@
     {
       "path": "content/collections_talks/conference35/index.md",
       "kind": "website",
-      "sha256": "0af3a459b85cec1fa26355d11fe711f3ada677319b04e6ffb9ad71ac1a0848a6"
+      "sha256": "e4c4ca8ad7597eba72e0791c85291992336d099a51f05d4d80947098939751f6"
     },
     {
       "path": "content/collections_talks/conference36/index.md",
@@ -6826,12 +6830,12 @@
     {
       "path": "content/collections_talks/conference37/index.md",
       "kind": "website",
-      "sha256": "2de07208501ce06193c6fc323419924d6a855020e97d301a3ae0c81dc93a04f9"
+      "sha256": "a57f0146a55a9ebd796e696d4e800be69a39ccf14f4ffbde81b38f4279c45a58"
     },
     {
       "path": "content/collections_talks/conference38/index.md",
       "kind": "website",
-      "sha256": "7a2f4ee6cf2a37388f4f13e60694472d65e73d2cdcbd79469250e47091465ee7"
+      "sha256": "7bde676ef6526b09cc240f03f636b4776dea52a6820f645d336a3eb68717f249"
     },
     {
       "path": "content/collections_talks/conference39/index.md",
@@ -6856,7 +6860,7 @@
     {
       "path": "content/collections_talks/conference42/index.md",
       "kind": "website",
-      "sha256": "7b673f6a74558bb5c84ed9efd355518b964beec80b93b09950032370f24134a8"
+      "sha256": "8c2731d5bca0aa14b44ac759aba9cee99c85cf901bed0934ccd008ff2f26483f"
     },
     {
       "path": "content/collections_talks/conference5/index.md",
@@ -7141,7 +7145,7 @@
     {
       "path": "data/cv_awards.json",
       "kind": "curated_docx_achievements",
-      "sha256": "58e3afe802cc8e7744708f1012c6384d89dd7bd37ac1d169b37b100be8ebc9ad"
+      "sha256": "45f5155bb41cdefbe765aa3251b968ebca34869ffe5765337172a0c7d987938d"
     },
     {
       "path": "docx/cv_old/20260529_CV_KevinRiehl_DE.docx",
@@ -7167,7 +7171,7 @@
     "professional_and_interpersonal_skills": 3,
     "technologies": 7,
     "certifications": 17,
-    "awards": 7,
+    "awards": 8,
     "scholarships": 2,
     "research_areas": 3,
     "research_grants": 3,

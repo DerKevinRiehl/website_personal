@@ -48,8 +48,24 @@ tags:
 # Display this page in the Featured widget?
 featured: true
 
+image:
+  focal_point: ''
+  preview_only: false
+
 ---
 
 *American Geophysical Union Annual Meeting (AGU 2026), San Francisco, CA, USA, December 7-11, 2026.*
 
 Mobility is a basic need, and road infrastructure creates substantial social value by enabling access to employment, education, and services. Yet when demand exceeds capacity, congestion generates economic, environmental, public-health, and quality-of-life externalities. As supply expansion is increasingly constrained by budgets, space, and induced demand, transport demand management (TDM) is an important complement to infrastructure and vehicle-focused solutions. Market-based TDM instruments (prices, subsidies, tradable rights, quotas, reservation mechanisms) influence travel choices (departure time, occupancy, mode, ownership, frequency) by targeting whether, when, where, how, with whom, and how often roads are used. Despite proven effectiveness, these instruments remain among the most controversial policy measures due to distributive equity concerns, and can only produce their intended effect when travellers have realistic alternatives and sufficient flexibility to respond. Travel demand elasticity therefore governs TDM success, yet surprisingly little is known (both quantitatively and qualitatively) about how elasticity relates to the effectiveness and acceptance of economic TDM instruments, or how this should inform policy design. This study synthesizes the global evidence on TDM measures and travel demand elasticity through a systematic literature review, and develops a framework linking them with a quantitative meta-analysis, addressing: (1) how demand elasticity is measured across TDM instruments; (2) which behavioural margins (timing, route, mode, occupancy, frequency, ownership) drive observed policy responses; (3) how instruments should be designed when travellers differ substantially in their ability to respond; and (4) how elasticity affects implementation success and instrument choice.
+
+<table>
+  <tr>
+    <td>{{< figure src="agu_1.jpg" width=100 >}}</td>
+    <td>{{< figure src="agu_2.jpg" width=100 >}}</td>
+    <td>{{< figure src="agu_3.jpg" width=100 >}}</td>
+    <td>{{< figure src="agu_4.jpg" width=100 >}}</td>
+  </tr>
+  <tr>
+    <td>{{< figure src="agu_5.jpg" width=100 >}}</td>
+  </tr>
+</table>

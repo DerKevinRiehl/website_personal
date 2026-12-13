@@ -109,6 +109,23 @@
       ]
     },
     {
+      "id": "dpg-physics-abitur-2014",
+      "year": 2014,
+      "name": "Deutsche Physikalische Gesellschaft (DPG) Physics Abitur Award",
+      "distinction": "Best Abitur in physics in Hessen",
+      "awarding_body": "Deutsche Physikalische Gesellschaft",
+      "rank": null,
+      "location": "Hessen, Germany",
+      "user_confirmation": "The candidate confirmed receiving this award from Deutsche Physikalische Gesellschaft for the best physics Abitur in Hessen.",
+      "sources": [
+        {
+          "path": "content/experience/education/_index.md",
+          "locator": "Education; Highschool Student / German Abitur",
+          "quote": "Best Abitur (high school diploma) of the year in school, and best exam in physics examination of the year in Hessen."
+        }
+      ]
+    },
+    {
       "id": "invent-a-chip-2013",
       "year": 2013,
       "name": "BMBF Invent A Chip Competition",

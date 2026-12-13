@@ -1,5 +1,5 @@
 KEVIN RIEHL — COMPREHENSIVE MASTER CV
-Snapshot: 2026-12-05 | Language: English
+Snapshot: 2026-12-12 | Language: English
 
 For ChatGPT: Tailor a CV to the supplied job description using this dossier as the evidence base. Select relevant material and preserve factual accuracy. Do not invent experience, credentials, metrics or dates. Use DATA QUALITY NOTES before resolving ambiguous information.
 
@@ -478,7 +478,7 @@ Credential link: https://www.coursera.org/account/accomplishments/specialization
 Sources: content/experience/skills/_index.md [certifications]
 
 
-COMPETITION AWARDS
+HONOURS AND AWARDS
 ==================
 
 2025 | ETH Datathon — Alpiq Challenge | Second prize | Zürich, Switzerland
@@ -498,6 +498,9 @@ Sources: data/cv_awards.json; docx/cv_old/20261112_CV_KevinRiehl_EN.docx; docx/c
 
 2019 | DZ BANK Karrierepreis | First prize — best thesis in finance | Frankfurt am Main, Germany
 Sources: data/cv_awards.json; docx/cv_old/20261112_CV_KevinRiehl_EN.docx; docx/cv_old/20260529_CV_KevinRiehl_DE.docx
+
+2014 | Deutsche Physikalische Gesellschaft (DPG) Physics Abitur Award | Best Abitur in physics in Hessen | Hessen, Germany
+Sources: data/cv_awards.json; content/experience/education/_index.md [Education; Highschool Student / German Abitur]
 
 2013 | BMBF Invent A Chip Competition | First prize | Aachen & Hannover, Germany
 Sources: data/cv_awards.json; docx/cv_old/20261112_CV_KevinRiehl_EN.docx; docx/cv_old/20260529_CV_KevinRiehl_DE.docx
@@ -1077,7 +1080,7 @@ Sources: content/collections_talks/conference39/index.md
 
 Sample-Efficiency of Kolmogorov–Arnold Networks [collections_talks-conference38]
 Authors: Kevin Riehl; Shaimaa K. El-Baklish; Fan Wu; Anastasios Kouvelas
-Date listed: 2026-12-12 | UPCOMING AS OF SNAPSHOT; completed presentation not established
+Date listed: 2026-12-12
 Category: talk_or_conference_listing
 Venue: 40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Representations for the Physical Sciences Workshop, Paris, France, December 9-13, 2026.
 Website announcement date: 2026-11-05
@@ -1093,7 +1096,7 @@ Sources: content/collections_talks/conference38/index.md
 
 ARA: Agentic Reproducibility Assessment For Scalable Support Of Scientific Peer-Review [collections_talks-conference37]
 Authors: Kevin Riehl; Andres L. Marin; Nikiforos Zacharof; Fan Wu; Patrick Langer; Robert Jakob; Anastasios Kouvelas; Georgios Fontaras; Michail A. Makridis
-Date listed: 2026-12-12 | UPCOMING AS OF SNAPSHOT; completed presentation not established
+Date listed: 2026-12-12
 Category: talk_or_conference_listing
 Venue: 40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), NeurIPS’26 Workshop on AI-Native Academia: Authorship, Peer Review, and Conference Governance under AI, Atlanta, USA, December 9-13, 2026.
 Website announcement date: 2026-11-05
@@ -1112,7 +1115,7 @@ Sources: content/collections_talks/conference37/index.md
 
 Transport Demand Management and Travel Demand Elasticity: What We Know, What We Don’t Know, and Why Context Matters [collections_talks-conference35]
 Authors: Kevin Riehl; Edgar Virgüez; Anastasios Kouvelas; Ines Azevedo
-Date listed: 2026-12-11 | UPCOMING AS OF SNAPSHOT; completed presentation not established
+Date listed: 2026-12-11
 Category: talk_or_conference_listing
 Venue: American Geophysical Union Annual Meeting (AGU 2026), San Francisco, CA, USA, December 7-11, 2026.
 Website announcement date: 2026-11-05
@@ -1125,7 +1128,7 @@ Sources: content/collections_talks/conference35/index.md
 
 Claude Coke: Prevent Automated Crime by Agents [collections_talks-conference36]
 Authors: Gabor Hollbeck; Baran Peters; Alexander von Recum; Yuri Simantob; Jan Granacher; Alec McGail; Kevin Riehl
-Date listed: 2026-12-09 | UPCOMING AS OF SNAPSHOT; completed presentation not established
+Date listed: 2026-12-09
 Category: talk_or_conference_listing
 Venue: 40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Position Paper Track, Sydney, Australia, December 6-12, 2026.
 Website announcement date: 2026-11-05
@@ -2177,7 +2180,7 @@ Sources: content/publication/journal12/index.md
 
 upcoming-events: Some listed conference contributions are dated after this dossier's as_of date.
 Handling: Label them as future listings without asserting a completed presentation or a verified acceptance status.
-Sources: content/collections_talks/conference41/index.md; content/collections_talks/conference40/index.md; content/collections_talks/conference39/index.md; content/collections_talks/conference38/index.md; content/collections_talks/conference37/index.md; content/collections_talks/conference35/index.md; content/collections_talks/conference36/index.md
+Sources: content/collections_talks/conference41/index.md; content/collections_talks/conference40/index.md; content/collections_talks/conference39/index.md
 
 reviewer-profile-label: A profile is labeled 'SCOPus Me' but its supplied URL is a Web of Science author record.
 Handling: Retain the label as listed and the actual URL; do not infer a Scopus ID.
@@ -2193,5 +2196,5 @@ COVERAGE AND MAINTENANCE
 - Media records contain titles, summaries and source links. General third-party newspaper article text is not represented as the candidate's own achievement.
 - Excluded theme demonstration posts, events, slides, unused layout experiments and duplicated overview timelines from the canonical career records.
 - The dossier files live outside Hugo's static and content directories and are not linked for public download.
-Record counts: {"experience": 18, "education": 8, "academic_distinctions": 1, "technical_skills": 3, "professional_and_interpersonal_skills": 3, "technologies": 7, "certifications": 17, "awards": 7, "scholarships": 2, "research_areas": 3, "research_grants": 3, "publications_and_other_research_outputs": 30, "talks_and_conference_contributions": 42, "software_and_datasets": 32, "teaching_appointments": 2, "student_supervision": 19, "review_activities": 30, "science_communication": 2, "media_coverage": 15, "additional_portfolio": 8, "community_engagement": 2, "evidence_highlights": 5}
+Record counts: {"experience": 18, "education": 8, "academic_distinctions": 1, "technical_skills": 3, "professional_and_interpersonal_skills": 3, "technologies": 7, "certifications": 17, "awards": 8, "scholarships": 2, "research_areas": 3, "research_grants": 3, "publications_and_other_research_outputs": 30, "talks_and_conference_contributions": 42, "software_and_datasets": 32, "teaching_appointments": 2, "student_supervision": 19, "review_activities": 30, "science_communication": 2, "media_coverage": 15, "additional_portfolio": 8, "community_engagement": 2, "evidence_highlights": 5}
 Rebuild instructions: docx/cv_docx/README.txt. Full source hashes and original award evidence are retained in the matching JSON dossier.

@@ -347,6 +347,8 @@ def verify_docx(award_data: dict):
     for item in award_data["awards"] + award_data["scholarships"] + grant_evidence:
         for evidence in item["sources"]:
             path = evidence["path"]
+            if not path.endswith(".docx"):
+                continue
             if path not in cache:
                 with ZipFile(ROOT / path) as archive:
                     tree = ElementTree.fromstring(archive.read("word/document.xml"))
@@ -370,7 +372,7 @@ def awards_page(award_data: dict) -> str:
         end = date.fromisoformat(item["end_date"] + "-01").strftime("%B %Y")
         scholarships.append(f"### {item['name']}\n\n**{start} – {end}**\n\n{item['description']}")
     data = {
-        "title": "Awards", "type": "landing", "summary": "Competition awards and scholarships.",
+        "title": "Awards", "type": "landing", "summary": "Awards and scholarships.",
         "design": {"spacing": "5rem"},
         "sections": [
             {"block": "collection", "content": {"title": None, "text": "<br><br><br><br>",
@@ -627,7 +629,7 @@ def text_cv(cv: dict) -> str:
             if item.get(key):
                 lines.append(f"{label}: {item[key]}")
         evidence(item)
-    heading("Competition awards")
+    heading("Honours and awards")
     for item in cv["awards"]:
         lines.extend([f"{item['year']} | {item['name']} | {item['distinction']} | {item['location']}"])
         evidence(item)
